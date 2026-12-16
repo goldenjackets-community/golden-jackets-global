@@ -208,9 +208,9 @@
         "top": "25%",
         "left": "22%"
       },
-      "members": 36,
+      "members": 37,
       "breakdown": {
-        "golden": 31,
+        "golden": 32,
         "alumni": 4,
         "challenger": 1,
         "rising": 0
@@ -458,10 +458,10 @@
     }
   ],
   "stats": {
-    "members": 284,
-    "certifications": "3415+",
+    "members": 285,
+    "certifications": "3427+",
     "active_chapters": 15,
     "countries": 21
   },
-  "last_updated": "2026-12-16T10:38:59Z"
+  "last_updated": "2026-12-16T20:37:33Z"
 }
